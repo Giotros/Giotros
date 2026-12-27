@@ -73,6 +73,17 @@ A marketplace for buying and selling SaaS products, with listings, claiming, com
 </tr>
 </table>
 
+### Projects at a glance
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [VERA](https://github.com/Giotros/vera-ai-content-detector) | Checks whether an image or video looks generated, entirely on your own machine | Python, OpenCV, PyQt5 |
+| [InfoTracker](https://github.com/Giotros/infotracker) | Tracks supplier product data from XML feeds, with history | FastAPI, PostgreSQL, Next.js |
+| [xml-change-tracker](https://github.com/Giotros/xml-change-tracker) | Snapshots an XML feed and shows what changed between two dates | Python, pandas, Streamlit |
+| [Serverless RAG](https://github.com/Giotros/Serverless-Rag) | Questions over your own documents without running a server | Python, AWS |
+| [obsidian-security](https://github.com/Giotros/obsidian-security) | A small, readable security suite for Linux servers | Bash, Linux |
+| [b2bdata](https://github.com/Giotros/b2bdata) | Reads demand out of how fast supplier stock disappears | JavaScript, data |
+
 ### How I work
 
 I like small tools that do one thing honestly. I would rather ship a rough version people can touch than a perfect plan nobody sees. When something breaks, I want the error message to tell the truth. When a number goes in a README, it should be a number I measured.
