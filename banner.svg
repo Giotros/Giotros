@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="George Trochidis">
+  <rect width="1200" height="300" fill="#fafaf8"/>
+
+  <!-- one thin hill line, a hint of fog -->
+  <path d="M0 252 C 240 222, 420 244, 640 214 C 840 187, 1020 214, 1200 196" fill="none" stroke="#c9c7c2" stroke-width="1.5"/>
+  <path d="M0 266 C 260 240, 480 258, 720 232 C 920 211, 1060 230, 1200 218" fill="none" stroke="#e3e1dc" stroke-width="1.5"/>
+
+  <!-- single accent -->
+  <circle cx="1086" cy="92" r="7" fill="#c75b39"/>
+
+  <text x="96" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="400" fill="#2b2a28">George Trochidis</text>
+  <text x="98" y="162" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="2.5" fill="#8a8883">BUILDING WHAT'S NEXT · THESSALONIKI</text>
+</svg>
