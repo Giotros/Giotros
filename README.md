@@ -45,6 +45,8 @@ A small, transparent security suite for Linux servers. Plain Bash, zero dependen
 
 Reads demand out of supplier stock. Compare two snapshots of a catalogue and the rate at which stock disappears tells you what is selling, even when nobody shares sales data with you.
 
+[Live demo](https://b2bdata.pages.dev)
+
 `JavaScript` `Data` `Snapshot diffing`
 
 </td>
